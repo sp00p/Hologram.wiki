@@ -1,7 +1,6 @@
 # Hologram Wiki 
 
 Welcome to the Hologram Wiki! 
-| Supported Colors |
 **Note that colors are CaSe SeNsItIvE **
 |------------------| 
 |BLACK             | 
