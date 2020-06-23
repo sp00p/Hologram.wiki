@@ -26,6 +26,15 @@ The distance each hologram will be from one another.
 
 The multi-line hologram supports the creation of up to three lines of holograms. There is color and space support for all lines. 
 
+### holocolors 
+
+```
+holocolors 
+```
+
+Sends all supported colors and their color codes in chat. 
+
+
 ### Delete a hologram 
 ```
 hologram delete <message>
