@@ -1,23 +1,23 @@
 ### Create a hologram
 ```
-hologram create [c] [COLOR] <y> <YPOS> <bold> <italic> <strikethrough> <magic> <message>
+hologram create cc <message> y <yPosition> (Note: You can use _'s for spaces.)
 ```
 
-The main command used to create holograms ([]'s mean an argument is optional while <>'s mean that an argument is required. Bold, italic, strikethrough, and magic must be false if you aren't using them (not case sensitive). 
+You can use this command to create holograms. The <>'s represent the arguments you have to provide. 
 
-### YPOS
+### message 
+
+The name of your hologram as well as the text it will display (will be replaced with a different system in the future).
+
+### yPosition
 
 The number you want to use for the Y position of your hologram.
 
-### COLOR 
-
-The color that you want to use for your hologram's text.
-
 ### Delete a hologram 
 ```
-hologram delete <HologramName>
+hologram delete <message>
 ```
 
-### HologramName 
+### message 
 
-Case sensitive to the name of the hologram you created. May be updated with tags in the future.
+This will delete any hologram that contains the string you input for message. This is just a temporary deletion method and will be replaced with a better system in the future.
