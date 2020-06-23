@@ -3,7 +3,7 @@
 hologram create <message> <yPosition> (Note: You can use _'s for spaces.)
 ```
 
-You can use this command to create holograms. The <>'s represent the arguments you have to provide. 
+You can use this command to create holograms. The <>'s represent the arguments you have to provide. Hologram's text color is white by default.
 
 ### message 
 
