@@ -1,4 +1,4 @@
-### Create a hologram
+### Create a standard hologram
 ```
 hologram create <message> <yPosition> (Note: You can use _'s for spaces.)
 ```
@@ -12,6 +12,19 @@ The name of your hologram as well as the text it will display (will be replaced 
 ### yPosition
 
 The number you want to use for the Y position of your hologram.
+
+## Create a multi-line hologram
+```
+mlhologram create <line1> <line2> <line3> <yPos> <decreaseScale> (Note: The holograms will start at the given yPos and decrease from there)
+```
+
+### decreaseScale 
+
+The distance each hologram will be from one another.
+
+### line1, line2, line3
+
+The multi-line hologram supports the creation of up to three lines of holograms. There is color and space support for all lines. 
 
 ### Delete a hologram 
 ```
