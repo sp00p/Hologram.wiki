@@ -1,6 +1,6 @@
 ### Create a hologram
 ```
-hologram create cc <message> y <yPosition> (Note: You can use _'s for spaces.)
+hologram create <message> <yPosition> (Note: You can use _'s for spaces.)
 ```
 
 You can use this command to create holograms. The <>'s represent the arguments you have to provide. 
