@@ -15,12 +15,12 @@ The number you want to use for the Y position of your hologram.
 
 ## Create a multi-line hologram
 ```
-mlhologram create <line1> <line2> <line3> <yPos> <decreaseScale> (Note: The holograms will start at the given yPos and decrease from there)
+mlhologram create <line1> <line2> <line3> <yPos> <scale> (Note: The holograms will start at the given yPos and decrease from there)
 ```
 
-### decreaseScale 
+### scale 
 
-The distance each hologram will be from one another.
+The distance each hologram will be from one another compared to the initial yPosition given.
 
 ### line1, line2, line3
 
